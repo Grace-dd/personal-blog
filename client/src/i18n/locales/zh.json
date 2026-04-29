@@ -1,0 +1,218 @@
+{
+  "common": {
+    "appName": "MuseBlog",
+    "back": "返回",
+    "save": "保存",
+    "cancel": "取消",
+    "loading": "加载中...",
+    "loadMore": "加载更多",
+    "noMore": "已经到底了",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录",
+    "createPost": "写博客",
+    "settings": "设置",
+    "profile": "个人主页",
+    "admin": "后台",
+    "notifications": "通知",
+    "viewPosts": "查看内容",
+    "active": "当前使用",
+    "comingSoon": "敬请期待",
+    "saveItem": "收藏",
+    "savedItem": "已收藏"
+  },
+  "splash": {
+    "subtitle": "一个适合文字、图片、声音和沉浸阅读的高级博客空间。"
+  },
+  "theme": {
+    "label": "主题",
+    "helper": "切换后会立即生效，并自动保存在本地。",
+    "options": {
+      "light": {
+        "name": "默认主题",
+        "description": "极简、干净，适合长时间阅读和稳定浏览。"
+      },
+      "sun": {
+        "name": "黄色主题",
+        "description": "更活泼、更明亮，同时保持内容清晰可读。"
+      },
+      "violet": {
+        "name": "紫色主题",
+        "description": "带一点科技感和梦幻感的发光氛围。"
+      },
+      "meadow": {
+        "name": "绿色主题",
+        "description": "清新自然，适合更轻松的阅读和创作节奏。"
+      },
+      "prism": {
+        "name": "彩色主题",
+        "description": "渐变和多色点缀更强，视觉更像独立 App。"
+      }
+    }
+  },
+  "language": {
+    "label": "语言",
+    "helper": "页面文案会即时切换。",
+    "zh": "中文",
+    "en": "英文",
+    "ko": "韩文"
+  },
+  "auth": {
+    "eyebrow": "极简内容社区",
+    "title": "用更安静、更柔和的方式分享文字与多媒体内容。",
+    "description": "整体体验参考内容型社交产品，但更强调阅读舒适度、留白和内容本身。",
+    "features": {
+      "one": "支持主题与语言切换",
+      "two": "圆角卡片与柔和阴影",
+      "three": "适配手机、平板与桌面"
+    },
+    "loginTitle": "欢迎回来",
+    "registerTitle": "创建账号",
+    "loginDescription": "登录后继续浏览、发布与互动。",
+    "registerDescription": "使用用户名、邮箱和密码注册账号。",
+    "email": "邮箱",
+    "password": "密码",
+    "username": "用户名",
+    "displayName": "昵称",
+    "loginButton": "立即登录",
+    "registerButton": "创建账号",
+    "logoutSuccess": "你已退出登录",
+    "authenticated": "已登录",
+    "currentAccount": "当前账号",
+    "welcome": "欢迎回来，{{name}}",
+    "goFeed": "进入首页",
+    "goCreate": "去写博客",
+    "goAdmin": "进入后台"
+  },
+  "feed": {
+    "eyebrow": "内容流",
+    "title": "一个安静、轻盈、以内容为中心的博客首页。",
+    "description": "卡片布局、柔和动效与合理留白，让图文音视频内容自然成为视觉主角。",
+    "write": "发布内容",
+    "stateTitle": "搜索状态",
+    "totalPosts": "内容总数：{{count}}",
+    "currentPage": "当前页：{{page}}",
+    "loadedItems": "已加载：{{count}}",
+    "sortMode": "排序方式：{{value}}",
+    "keyword": "关键词：{{value}}",
+    "author": "作者：{{value}}",
+    "tag": "标签：{{value}}",
+    "emptyTitle": "没有找到内容",
+    "emptyDescription": "可以尝试调整关键词、标签或作者条件。",
+    "manage": {
+      "edit": "编辑",
+      "delete": "删除",
+      "view": "查看",
+      "share": "分享"
+    },
+    "stats": {
+      "likes": "{{count}} 次点赞",
+      "comments": "{{count}} 条评论"
+    }
+  },
+  "filters": {
+    "searchContent": "搜索内容",
+    "searchContentPlaceholder": "搜索标题、摘要或正文",
+    "searchAuthor": "搜索作者",
+    "searchAuthorPlaceholder": "输入用户名或邮箱",
+    "sort": "排序",
+    "status": "状态",
+    "tags": "标签",
+    "clear": "清除",
+    "searchButton": "开始搜索",
+    "sortLatest": "最新优先",
+    "sortOldest": "最早优先",
+    "sortUpdated": "最近更新",
+    "statusPublished": "已发布",
+    "statusDraft": "草稿",
+    "statusAll": "全部状态"
+  },
+  "profile": {
+    "mine": "我的主页",
+    "author": "作者主页",
+    "emptyBio": "这个用户还没有填写简介。",
+    "userContent": "用户内容",
+    "postsTitle": "{{name}} 的内容",
+    "totalPosts": "总内容数：{{count}}",
+    "editProfile": "编辑资料",
+    "empty": "这个用户还没有发布内容。"
+  },
+  "editor": {
+    "createEyebrow": "发布内容",
+    "editEyebrow": "编辑内容",
+    "createTitle": "创作一条更有呼吸感的内容卡片",
+    "editTitle": "继续打磨你的发布内容",
+    "title": "标题",
+    "summary": "摘要",
+    "content": "正文编辑器",
+    "tags": "标签",
+    "status": "状态",
+    "backToPosts": "返回首页",
+    "publish": "立即发布",
+    "update": "保存更新",
+    "uploadTitle": "上传媒体",
+    "uploadDescription": "支持图片、视频和音频，让一条内容拥有更完整的表达方式。",
+    "chooseFiles": "选择文件",
+    "uploadFiles": "上传文件",
+    "attachedMedia": "已添加的媒体",
+    "noMedia": "暂未添加媒体内容。",
+    "remove": "移除",
+    "previewPending": "待上传：{{value}}",
+    "placeholderTitle": "写一个清晰、耐看的标题",
+    "placeholderSummary": "为内容流准备一句简洁摘要",
+    "placeholderContent": "在这里开始写作，让内容成为页面真正的主角。",
+    "placeholderTags": "设计, 日记, 音频"
+  },
+  "navbar": {
+    "feed": "首页",
+    "profile": "主页",
+    "publish": "发布",
+    "settings": "设置"
+  },
+  "shell": {
+    "welcomeBack": "欢迎回来，{{name}}",
+    "feedEyebrow": "今日推荐",
+    "feedDescription": "把搜索、推荐、写作入口和内容流收进一个更稳定的阅读界面。",
+    "searchHint": "搜索用户、标题、摘要或正文",
+    "searchMeta": "搜索结果会按用户和博客分组展示，避免信息挤在一起。",
+    "users": "用户",
+    "blogs": "博客",
+    "noMatchingUsers": "没有匹配的用户",
+    "noMatchingBlogs": "没有匹配的内容",
+    "recommended": "推荐内容",
+    "recommendedHint": "结合最近互动、媒体丰富度和发布时间做了轻量推荐。",
+    "featured": "精选推荐",
+    "featuredHint": "更适合快速浏览、打开详情或继续互动。",
+    "trendingTopics": "热门标签",
+    "trendingHint": "点一下就能直接切到对应内容。",
+    "openTopic": "查看标签",
+    "writeCardTitle": "开始一篇新的博客",
+    "writeCardDescription": "写下一段文字、上传一张图或一段音频，把灵感变成完整内容。",
+    "openComposer": "马上创作",
+    "quickActions": "快捷操作",
+    "refreshFeed": "刷新内容流",
+    "forYou": "为你推荐",
+    "inbox": "消息",
+    "inboxHint": "通知和私信都收进这里，减少入口分散。",
+    "dm": "私信",
+    "directMessages": "私信对话",
+    "typeMessage": "输入一条消息",
+    "send": "发送",
+    "notificationsEmpty": "还没有新的通知",
+    "messagesEmpty": "还没有私信对话",
+    "messagePlaceholderOne": "你的新文章很安静，很有呼吸感。",
+    "messagePlaceholderTwo": "谢谢你，我也想让它看起来更舒服一些。",
+    "messagePlaceholderThree": "可以分享一下你的视频剪辑流程吗？",
+    "messagePlaceholderFour": "当然，我准备再写一篇幕后记录。",
+    "preferences": "个性化偏好",
+    "preferencesHint": "语言和主题会立即生效，并在下次访问时保持。",
+    "posts": "内容",
+    "likes": "点赞",
+    "comments": "评论",
+    "yourSpace": "你的空间",
+    "yourPosts": "我的内容流",
+    "profileHint": "这里展示你的公开内容、统计和个性化设置入口。",
+    "viewAll": "查看全部",
+    "floatingCompose": "写博客"
+  }
+}

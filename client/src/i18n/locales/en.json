@@ -1,0 +1,226 @@
+{
+  "common": {
+    "appName": "MuseBlog",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "loadMore": "Load more",
+    "noMore": "You have reached the end",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "createPost": "Write Blog",
+    "settings": "Settings",
+    "profile": "Profile",
+    "admin": "Admin",
+    "notifications": "Notifications",
+    "viewPosts": "View Posts",
+    "active": "Active",
+    "comingSoon": "Coming soon",
+    "saveItem": "Save",
+    "savedItem": "Saved"
+  },
+  "splash": {
+    "subtitle": "A slower, richer place for words, photos, sound, and thoughtful reading."
+  },
+  "theme": {
+    "label": "Theme",
+    "helper": "Theme changes apply instantly and are saved locally.",
+    "options": {
+      "light": {
+        "name": "Default",
+        "description": "Minimal, editorial, and easy to read across long sessions."
+      },
+      "sun": {
+        "name": "Yellow",
+        "description": "Bright, playful, and warm without losing readability."
+      },
+      "violet": {
+        "name": "Purple",
+        "description": "A dreamier, tech-leaning theme with a subtle neon mood."
+      },
+      "meadow": {
+        "name": "Green",
+        "description": "Fresh and natural, with softer contrast for relaxed reading."
+      },
+      "prism": {
+        "name": "Color",
+        "description": "Layered gradients and richer accents for a more app-like presence."
+      },
+      "blue": {
+        "name": "Blue",
+        "description": "Clean, airy, and polished with crisp sky-toned highlights."
+      },
+      "pink": {
+        "name": "Pink",
+        "description": "Soft, rounded, and sweet with playful blush accents."
+      }
+    }
+  },
+  "language": {
+    "label": "Language",
+    "helper": "All page copy updates right away.",
+    "zh": "Chinese",
+    "en": "English",
+    "ko": "Korean"
+  },
+  "auth": {
+    "eyebrow": "Minimal Social Publishing",
+    "title": "Share thoughtful moments with a calm Instagram-inspired blog.",
+    "description": "A soft, content-first interface for writing, browsing, and building a personal publishing rhythm.",
+    "features": {
+      "one": "Theme and language switcher",
+      "two": "Rounded cards and soft shadows",
+      "three": "Responsive, content-focused layout"
+    },
+    "loginTitle": "Welcome back",
+    "registerTitle": "Create your account",
+    "loginDescription": "Sign in to continue your reading and publishing flow.",
+    "registerDescription": "Register with username, email, and password.",
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "displayName": "Display Name",
+    "loginButton": "Sign in",
+    "registerButton": "Create account",
+    "logoutSuccess": "You have logged out",
+    "authenticated": "Authenticated",
+    "currentAccount": "Current account",
+    "welcome": "Welcome back, {{name}}",
+    "goFeed": "Go to feed",
+    "goCreate": "Write a post",
+    "goAdmin": "Open admin panel"
+  },
+  "feed": {
+    "eyebrow": "Daily Feed",
+    "title": "A quiet, visual stream for words, images, video, and audio.",
+    "description": "Minimal cards, generous spacing, and gentle motion keep the focus on stories instead of chrome.",
+    "write": "Write a Post",
+    "stateTitle": "Search State",
+    "totalPosts": "Total posts: {{count}}",
+    "currentPage": "Current page: {{page}}",
+    "loadedItems": "Loaded items: {{count}}",
+    "sortMode": "Sort mode: {{value}}",
+    "keyword": "Keyword: {{value}}",
+    "author": "Author: {{value}}",
+    "tag": "Active tag: {{value}}",
+    "emptyTitle": "No posts found",
+    "emptyDescription": "Try adjusting your keywords, tags, or author filter.",
+    "manage": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "view": "View",
+      "share": "Share"
+    },
+    "stats": {
+      "likes": "{{count}} likes",
+      "comments": "{{count}} comments"
+    }
+  },
+  "filters": {
+    "searchContent": "Search content",
+    "searchContentPlaceholder": "Search users, titles, summaries, or content",
+    "searchAuthor": "Search author",
+    "searchAuthorPlaceholder": "Filter by username or email",
+    "sort": "Sort",
+    "status": "Status",
+    "tags": "Tags",
+    "clear": "Clear",
+    "searchButton": "Search",
+    "sortLatest": "Latest first",
+    "sortOldest": "Oldest first",
+    "sortUpdated": "Recently updated",
+    "statusPublished": "Published",
+    "statusDraft": "Draft",
+    "statusAll": "All statuses"
+  },
+  "profile": {
+    "mine": "My Profile",
+    "author": "Author Profile",
+    "emptyBio": "This user has not added a bio yet.",
+    "userContent": "User Content",
+    "postsTitle": "{{name}}'s posts",
+    "totalPosts": "Total posts: {{count}}",
+    "editProfile": "Edit Profile",
+    "empty": "This user has not published any posts yet."
+  },
+  "editor": {
+    "createEyebrow": "Create Post",
+    "editEyebrow": "Edit Post",
+    "createTitle": "Compose a calm, visual story",
+    "editTitle": "Refine your published story",
+    "title": "Title",
+    "summary": "Summary",
+    "content": "Content editor",
+    "tags": "Tags",
+    "status": "Status",
+    "backToPosts": "Back to feed",
+    "publish": "Publish Post",
+    "update": "Update Post",
+    "uploadTitle": "Upload media",
+    "uploadDescription": "Add image, video, or audio before publishing to build a richer story preview.",
+    "chooseFiles": "Choose files",
+    "uploadFiles": "Upload files",
+    "attachedMedia": "Attached media",
+    "noMedia": "No media attached yet.",
+    "remove": "Remove",
+    "previewPending": "Pending: {{value}}",
+    "placeholderTitle": "Write a clear, memorable title",
+    "placeholderSummary": "A short introduction for the feed",
+    "placeholderContent": "Write your story here. Keep the voice calm, visual, and reader-friendly.",
+    "placeholderTags": "design, journal, audio"
+  },
+  "navbar": {
+    "feed": "Feed",
+    "profile": "Profile",
+    "publish": "Publish",
+    "settings": "Settings"
+  },
+  "shell": {
+    "welcomeBack": "Welcome back, {{name}}",
+    "feedEyebrow": "Today's picks",
+    "feedDescription": "Search, recommendations, quick writing entry points, and the feed all live inside one steadier reading surface.",
+    "searchHint": "Search users, titles, summaries, or content",
+    "searchMeta": "Results are grouped by people and posts so the layout stays clean.",
+    "users": "Users",
+    "blogs": "Blogs",
+    "noMatchingUsers": "No matching users",
+    "noMatchingBlogs": "No matching blogs",
+    "recommended": "Recommended",
+    "recommendedHint": "A lightweight mix based on recent activity, media richness, and freshness.",
+    "featured": "Featured stories",
+    "featuredHint": "A richer set for quick scanning before you dive into the full feed.",
+    "trendingTopics": "Trending tags",
+    "trendingHint": "Tap a tag to jump into a focused stream.",
+    "openTopic": "Open tag",
+    "writeCardTitle": "Start a new blog",
+    "writeCardDescription": "Drop in a paragraph, an image, or a voice note and turn a small idea into a complete post.",
+    "openComposer": "Start writing",
+    "quickActions": "Quick actions",
+    "refreshFeed": "Refresh feed",
+    "forYou": "For you",
+    "inbox": "Inbox",
+    "inboxHint": "Notifications and direct messages live together here to reduce scattered entry points.",
+    "dm": "DM",
+    "directMessages": "Direct messages",
+    "typeMessage": "Type a message",
+    "send": "Send",
+    "notificationsEmpty": "No notifications yet",
+    "messagesEmpty": "No message threads yet",
+    "messagePlaceholderOne": "Your latest post feels calm and beautifully paced.",
+    "messagePlaceholderTwo": "Thank you. I wanted it to feel softer and easier to read.",
+    "messagePlaceholderThree": "Could you share the workflow behind your video edit?",
+    "messagePlaceholderFour": "Absolutely. I am planning a behind-the-scenes note next.",
+    "preferences": "Personal preferences",
+    "preferencesHint": "Theme and language take effect instantly and stay saved for your next visit.",
+    "posts": "Posts",
+    "likes": "Likes",
+    "comments": "Comments",
+    "yourSpace": "Your space",
+    "yourPosts": "My content stream",
+    "profileHint": "Your public content, account stats, and personalization settings all live here.",
+    "viewAll": "View all",
+    "floatingCompose": "Write"
+  }
+}
